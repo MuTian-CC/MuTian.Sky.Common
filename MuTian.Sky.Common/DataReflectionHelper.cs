@@ -68,6 +68,9 @@ namespace MuTian.Sky.Common
                     {
                         item.SetValue(obj, item.GetValue(model) == null ? null : Convert.ChangeType(item.GetValue(model).ToString(), Nullable.GetUnderlyingType(item.PropertyType)), null);
                     }
+                    else {
+                        item.SetValue(obj, item.GetValue(model) == null ? null : Convert.ChangeType(item.GetValue(model), item.PropertyType), null);
+                    }
                 }
             }
             return obj;
