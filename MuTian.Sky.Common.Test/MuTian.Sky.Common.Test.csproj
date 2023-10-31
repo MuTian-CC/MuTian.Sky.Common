@@ -23,7 +23,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\MuTian.Sky.Common\MuTian.Sky.Common\MuTian.Sky.Common.csproj" />
+    <ProjectReference Include="..\MuTian.Sky.Common\MuTian.Sky.Common.csproj" />
   </ItemGroup>
 
 </Project>
